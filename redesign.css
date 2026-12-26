@@ -197,6 +197,10 @@
   transition: transform 0.2s ease;
 }
 .partner-logo-box:hover { transform: translateY(-3px); }
+.partner-logo-box--dark {
+  background: #1e0b36;
+  border-color: rgba(192, 132, 252, 0.45);
+}
 .partner-logo-img { max-height: 68px; max-width: 185px; }
 .partner-logo-img--lg { max-height: 80px; max-width: 210px; }
 
