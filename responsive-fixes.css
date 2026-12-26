@@ -52,9 +52,34 @@ a { text-underline-offset: 3px; }
 /* Căn thẳng cột số giờ trong bảng Timeline */
 .timetable .tt-time { font-variant-numeric: tabular-nums; }
 
-/* --- 3. Tablet: cân bằng thẻ thứ 3 (tránh ô trống 2+1) --- */
+/* Khớp style h2 với h3 trong card để sửa lỗi nhảy bậc heading mà không đổi giao diện */
+.feature-card h2 {
+  font-family: var(--font-expanded);
+  font-size: 1.4rem;
+  font-weight: 700;
+  line-height: 1.12;
+  text-transform: uppercase;
+  color: var(--white);
+}
+
+/* Thay inline style="margin-top: 0;" trên News & Timeline */
+.subpage-section .feature-cards,
+.subpage-section .timetable-wrap {
+  margin-top: 0;
+}
+
+/* Focus bàn phím & vùng bấm chuẩn cho trang Contact */
+.form-field input:focus-visible,
+.form-field select:focus-visible,
+.form-field textarea:focus-visible {
+  outline: 2px solid #c084fc;
+  outline-offset: 2px;
+}
+.contact-submit { min-height: 44px; }
+
+/* --- 3. Tablet: chỉ trải ngang thẻ cuối khi tổng số thẻ LẺ (vd: 3 thẻ trang chủ) --- */
 @media (min-width: 721px) and (max-width: 980px) {
-  .feature-card:last-child {
+  .feature-card:last-child:nth-child(odd) {
     grid-column: 1 / -1;
     min-height: 300px;
   }
@@ -74,15 +99,20 @@ a { text-underline-offset: 3px; }
   .header-logo--desktop { display: none; }
   .header-logo--mobile {
     display: inline-flex;
+    order: 1;
     min-width: 44px;
     min-height: 44px;
     padding: 4px 0;
   }
   .header-logo--mobile img { height: 38px; }
-  .lang-switch { margin-left: auto; }
+  .lang-switch {
+    order: 2;
+    margin-left: auto;
+  }
 
   .nav-toggle-label {
     display: inline-flex;
+    order: 3;
     position: static;
     flex-direction: column;
     justify-content: center;

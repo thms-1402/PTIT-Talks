@@ -4,16 +4,31 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact Us - PTIT Talks</title>
+  <meta name="description" content="Contact the PTIT Talks organising team for media, sponsorship, speaker, and general inquiries.">
+  <meta name="keywords" content="contact PTIT Talks, sponsorship, media, PTIT Hanoi">
+  <meta name="author" content="PTIT Talks Team">
+  <link rel="icon" href="images/ptitTalks_logo.png" type="image/png">
   <link rel="stylesheet" href="styles.css?v=12">
+  <link rel="stylesheet" href="responsive-fixes.css?v=1">
 </head>
 <body id="top">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="site-header">
     <div class="header-inner">
+      <a href="index.html" class="header-logo header-logo--mobile" aria-label="PTIT Talks Homepage">
+        <img src="images/ptitTalks_logo.png" alt="PTIT Talks">
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
       <nav class="nav-group" aria-label="Primary navigation">
         <a href="news.html" class="nav-link">News</a>
         <a href="timeline.html" class="nav-link">Timeline</a>
 
-        <a href="index.html" class="header-logo" aria-label="PTIT Talks Homepage">
+        <a href="index.html" class="header-logo header-logo--desktop" aria-label="PTIT Talks Homepage">
           <img src="images/ptitTalks_logo.png" alt="PTIT Talks">
         </a>
 
@@ -24,12 +39,12 @@
     </div>
   </header>
 
-  <main class="subpage-canvas">
+  <main id="main-content" class="subpage-canvas">
     <section class="subpage-hero">
       <div class="container">
         <h1 class="subpage-title">Contact Us</h1>
         <p class="subpage-lead">
-          Reach our press office, sponsorship desk, or international delegation team for
+          Reach our press office, sponsorship desk, or organising team for
           inquiries about PTIT Talks.
         </p>
       </div>
@@ -38,15 +53,15 @@
     <section class="subpage-section">
       <div class="container">
         <div class="contact-simple">
-          <form class="contact-form" action="#" method="get">
+          <form class="contact-form" action="#" method="post">
             <div class="form-row-2">
               <div class="form-field">
                 <label for="name">Full Name</label>
-                <input id="name" name="name" type="text" placeholder="Your full name" required>
+                <input id="name" name="name" type="text" placeholder="Your full name" autocomplete="name" required>
               </div>
               <div class="form-field">
                 <label for="email">Email Address</label>
-                <input id="email" name="email" type="email" placeholder="you@example.com" required>
+                <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
               </div>
             </div>
 
@@ -55,7 +70,7 @@
               <select id="topic" name="topic">
                 <option value="press">Press &amp; Media Accreditation</option>
                 <option value="partners">Partnerships &amp; Sponsorship</option>
-                <option value="delegations">Artist &amp; Delegation Inquiry</option>
+                <option value="speakers">Speaker &amp; Guest Inquiry</option>
                 <option value="general">General Information</option>
               </select>
             </div>
@@ -80,7 +95,7 @@
   </footer>
 
   <a href="#top" class="back-to-top" aria-label="Back to top">
-    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <path d="M18 15l-6-6-6 6"/>
     </svg>
   </a>
