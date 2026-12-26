@@ -76,6 +76,10 @@ a { text-underline-offset: 3px; }
   outline-offset: 2px;
 }
 .contact-submit { min-height: 44px; }
+.form-field input::placeholder,
+.form-field textarea::placeholder {
+  color: rgba(255, 255, 255, 0.58);
+}
 
 /* --- 3. Tablet: chỉ trải ngang thẻ cuối khi tổng số thẻ LẺ (vd: 3 thẻ trang chủ) --- */
 @media (min-width: 721px) and (max-width: 980px) {
