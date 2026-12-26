@@ -1,17 +1,6 @@
 /* Nguyễn Đức Hiếu — PTIT Talks (Bug Fixes, Responsive & A11y) */
 
 /* --- 1. Accessibility & Browser Surfaces (giữ nguyên giao diện gốc) --- */
-.skip-link {
-  position: fixed;
-  top: -80px;
-  left: 16px;
-  z-index: 999;
-  padding: 10px 16px;
-  background: #ffffff;
-  color: #000000;
-  font-weight: 700;
-}
-.skip-link:focus { top: 16px; }
 :focus-visible { outline: 2px solid #c084fc; outline-offset: 3px; }
 ::selection { background: #c084fc; color: #09090b; }
 a { text-underline-offset: 3px; }
@@ -51,16 +40,6 @@ a { text-underline-offset: 3px; }
 
 /* Căn thẳng cột số giờ trong bảng Timeline */
 .timetable .tt-time { font-variant-numeric: tabular-nums; }
-
-/* Khớp style h2 với h3 trong card để sửa lỗi nhảy bậc heading mà không đổi giao diện */
-.feature-card h2 {
-  font-family: var(--font-expanded);
-  font-size: 1.4rem;
-  font-weight: 700;
-  line-height: 1.12;
-  text-transform: uppercase;
-  color: var(--white);
-}
 
 /* Thay inline style="margin-top: 0;" trên News & Timeline */
 .subpage-section .feature-cards,
