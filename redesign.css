@@ -185,25 +185,6 @@
   border: 0;
 }
 
-/* Khung nền sáng đồng nhất cho tất cả logo đối tác */
-.partner-logo-box {
-  width: 100%;
-  max-width: 240px;
-  min-height: 104px;
-  padding: 14px 20px;
-  border-radius: 14px;
-  background: #f8fafc;
-  border: 1px solid #e2e8f0;
-  transition: transform 0.2s ease;
-}
-.partner-logo-box:hover { transform: translateY(-3px); }
-.partner-logo-box--dark {
-  background: #1e0b36;
-  border-color: rgba(192, 132, 252, 0.45);
-}
-.partner-logo-img { max-height: 68px; max-width: 185px; }
-.partner-logo-img--lg { max-height: 80px; max-width: 210px; }
-
 /* --- Trang Timeline (Trục thời gian dọc) --- */
 .timeline-hero { padding: 52px 0 32px; text-align: center; }
 .timeline-hero .subpage-lead {
@@ -419,7 +400,6 @@
 @media (max-width: 480px) {
   .hero-actions, .timeline-cta-actions { flex-direction: column; align-items: stretch; }
   .ptit-btn { width: 100%; }
-  .partner-logo-box { max-width: 100%; }
   .footer-inner { padding-right: 54px; }
 }
 
