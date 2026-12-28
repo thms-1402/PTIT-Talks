@@ -1,22 +1,37 @@
 <!DOCTYPE html>
+<!-- Nguyễn Đức Hiếu — PTIT Talks Landing Page (EN) -->
 <html lang="en">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PTIT Talks - Hanoi, Vietnam</title>
+  <title>PTIT TALKS</title>
+  <meta name="description" content="PTIT Talks - Inspiring talkshow event for PTIT students in Hanoi featuring real stories, live Q&amp;A, and community networking.">
+  <meta name="keywords" content="PTIT Talks, PTIT, talkshow, Hanoi, student event, live Q&amp;A">
+  <meta name="author" content="PTIT Talks Team">
+  <link rel="icon" href="images/ptitTalks_logo.png" type="image/png">
   <link rel="stylesheet" href="styles.css?v=12">
+  <link rel="stylesheet" href="responsive-fixes.css?v=1">
 </head>
 
 <body id="top">
   <!-- Solid Black Header with the 4 requested tabs -->
   <header class="site-header">
     <div class="header-inner">
+      <a href="index.html" class="header-logo header-logo--mobile" aria-current="page" aria-label="PTIT Talks Homepage">
+        <img src="images/ptitTalks_logo.png" alt="PTIT Talks">
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
       <nav class="nav-group" aria-label="Primary navigation">
         <a href="news.html" class="nav-link">News</a>
         <a href="timeline.html" class="nav-link">Timeline</a>
 
-        <a href="index.html" class="header-logo" aria-current="page" aria-label="PTIT Talks Homepage">
+        <a href="index.html" class="header-logo header-logo--desktop" aria-current="page" aria-label="PTIT Talks Homepage">
           <img src="images/ptitTalks_logo.png" alt="PTIT Talks">
         </a>
 
@@ -44,7 +59,7 @@
           </p>
 
           <div class="feature-cards">
-            <article class="feature-card feature-card--blue">
+            <article class="feature-card">
               <img src="images/card-contest.jpg?v=2" alt="Audience engaging at PTIT Talks">
               <div class="feature-card-content">
                 <h3>MORE THAN<br>A TALK</h3>
@@ -52,7 +67,7 @@
               </div>
             </article>
 
-            <article class="feature-card feature-card--red">
+            <article class="feature-card">
               <img src="images/card-diversity.jpg?v=2" alt="Guest speaking into microphone during Live Q&amp;A">
               <div class="feature-card-content">
                 <h3>LIVE Q&amp;A<br>&amp; SHARING</h3>
@@ -60,7 +75,7 @@
               </div>
             </article>
 
-            <article class="feature-card feature-card--magenta">
+            <article class="feature-card">
               <img src="images/card-show.jpg?v=2" alt="PTIT student community gathering">
               <div class="feature-card-content">
                 <h3>STUDENT<br>COMMUNITY</h3>
@@ -87,6 +102,7 @@
               <iframe
                 src="https://www.youtube.com/embed/4bKYqJfYHAw"
                 title="PTIT Talks Video"
+                loading="lazy"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 allowfullscreen>
               </iframe>

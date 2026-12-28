@@ -1,18 +1,33 @@
 <!DOCTYPE html>
+<!-- Nguyễn Đức Hiếu — PTIT Talks Thời gian tổ chức (VI) -->
 <html lang="vi">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Thời gian tổ chức - PTIT Talks</title>
+  <title>PTIT TALKS</title>
+  <meta name="description" content="Lịch trình chi tiết các phiên thảo luận, chia sẻ diễn giả, hỏi đáp và giao lưu tại sự kiện PTIT Talks ở Hội trường A2.">
+  <meta name="keywords" content="lịch trình PTIT Talks, thời gian tổ chức, Hội trường A2, diễn giả, hỏi đáp, PTIT">
+  <meta name="author" content="PTIT Talks Team">
+  <link rel="icon" href="../images/ptitTalks_logo.png" type="image/png">
   <link rel="stylesheet" href="../styles.css?v=12">
+  <link rel="stylesheet" href="../responsive-fixes.css?v=1">
 </head>
 <body id="top">
   <header class="site-header">
     <div class="header-inner">
+      <a href="index.html" class="header-logo header-logo--mobile" aria-label="Trang chủ PTIT Talks">
+        <img src="../images/ptitTalks_logo.png" alt="PTIT Talks">
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Mở hoặc đóng menu điều hướng">
+      <label for="nav-toggle" class="nav-toggle-label">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
       <nav class="nav-group" aria-label="Điều hướng chính">
         <a href="news.html" class="nav-link">Tin tức</a>
         <a href="timeline.html" class="nav-link" aria-current="page">Thời gian tổ chức</a>
-        <a href="index.html" class="header-logo" aria-label="Trang chủ PTIT Talks">
+        <a href="index.html" class="header-logo header-logo--desktop" aria-label="Trang chủ PTIT Talks">
           <img src="../images/ptitTalks_logo.png" alt="PTIT Talks">
         </a>
         <a href="speakers.html" class="nav-link">Diễn giả</a>
@@ -34,7 +49,7 @@
 
     <section class="subpage-section">
       <div class="container">
-        <div class="timetable-wrap" style="margin-top: 0;">
+        <div class="timetable-wrap">
           <table class="timetable">
             <thead>
               <tr>
@@ -46,82 +61,82 @@
             </thead>
             <tbody>
               <tr>
-                <td class="tt-time">16:00 - 16:30</td>
-                <td class="tt-event">Đón khách &amp; Check-in</td>
-                <td>Đăng ký tham dự, nhận thẻ sự kiện và chào đón đại biểu</td>
-                <td>Sảnh</td>
+                <td class="tt-time" data-label="Thời gian">16:00 - 16:30</td>
+                <td class="tt-event" data-label="Nội dung">Đón khách &amp; Check-in</td>
+                <td data-label="Chi tiết">Đăng ký tham dự, nhận thẻ sự kiện và chào đón đại biểu</td>
+                <td data-label="Địa điểm">Sảnh</td>
               </tr>
               <tr>
-                <td class="tt-time">16:30 - 16:50</td>
-                <td class="tt-event">Lễ khai mạc</td>
-                <td>Phát biểu khai mạc từ Ban tổ chức và giới thiệu nhà tài trợ</td>
-                <td>Hội trường A2</td>
+                <td class="tt-time" data-label="Thời gian">16:30 - 16:50</td>
+                <td class="tt-event" data-label="Nội dung">Lễ khai mạc</td>
+                <td data-label="Chi tiết">Phát biểu khai mạc từ Ban tổ chức và giới thiệu nhà tài trợ</td>
+                <td data-label="Địa điểm">Hội trường A2</td>
               </tr>
               <tr>
-                <td class="tt-time">16:50 - 17:05</td>
-                <td class="tt-event">Diễn giả 1 - Nguyễn Văn A</td>
-                <td>Phần chia sẻ chính (15 phút)</td>
-                <td>Hội trường A2</td>
+                <td class="tt-time" data-label="Thời gian">16:50 - 17:05</td>
+                <td class="tt-event" data-label="Nội dung">Diễn giả 1 - Nguyễn Văn A</td>
+                <td data-label="Chi tiết">Phần chia sẻ chính (15 phút)</td>
+                <td data-label="Địa điểm">Hội trường A2</td>
               </tr>
               <tr>
-                <td class="tt-time">17:05 - 17:10</td>
-                <td class="tt-event">QnA - Nguyễn Văn A</td>
-                <td>Hỏi đáp nhanh cùng khán giả (5 phút)</td>
-                <td>Hội trường A2</td>
+                <td class="tt-time" data-label="Thời gian">17:05 - 17:10</td>
+                <td class="tt-event" data-label="Nội dung">QnA - Nguyễn Văn A</td>
+                <td data-label="Chi tiết">Hỏi đáp nhanh cùng khán giả (5 phút)</td>
+                <td data-label="Địa điểm">Hội trường A2</td>
               </tr>
               <tr>
-                <td class="tt-time">17:10 - 17:25</td>
-                <td class="tt-event">Diễn giả 2 - Nguyễn Thị B</td>
-                <td>Phần chia sẻ chính (15 phút)</td>
-                <td>Hội trường A2</td>
+                <td class="tt-time" data-label="Thời gian">17:10 - 17:25</td>
+                <td class="tt-event" data-label="Nội dung">Diễn giả 2 - Nguyễn Thị B</td>
+                <td data-label="Chi tiết">Phần chia sẻ chính (15 phút)</td>
+                <td data-label="Địa điểm">Hội trường A2</td>
               </tr>
               <tr>
-                <td class="tt-time">17:25 - 17:30</td>
-                <td class="tt-event">QnA - Nguyễn Thị B</td>
-                <td>Hỏi đáp nhanh cùng khán giả (5 phút)</td>
-                <td>Hội trường A2</td>
+                <td class="tt-time" data-label="Thời gian">17:25 - 17:30</td>
+                <td class="tt-event" data-label="Nội dung">QnA - Nguyễn Thị B</td>
+                <td data-label="Chi tiết">Hỏi đáp nhanh cùng khán giả (5 phút)</td>
+                <td data-label="Địa điểm">Hội trường A2</td>
               </tr>
               <tr>
-                <td class="tt-time">17:30 - 18:00</td>
-                <td class="tt-event">Teabreak &amp; Giao lưu</td>
-                <td>Nghỉ giải lao và thưởng thức đồ uống từ nhà tài trợ đồng hành</td>
-                <td>Sảnh</td>
+                <td class="tt-time" data-label="Thời gian">17:30 - 18:00</td>
+                <td class="tt-event" data-label="Nội dung">Teabreak &amp; Giao lưu</td>
+                <td data-label="Chi tiết">Nghỉ giải lao và thưởng thức đồ uống từ nhà tài trợ đồng hành</td>
+                <td data-label="Địa điểm">Sảnh</td>
               </tr>
               <tr>
-                <td class="tt-time">18:00 - 18:15</td>
-                <td class="tt-event">Văn nghệ ngắn</td>
-                <td>Tiết mục văn nghệ giao lưu khuấy động không khí chương trình</td>
-                <td>Hội trường A2</td>
+                <td class="tt-time" data-label="Thời gian">18:00 - 18:15</td>
+                <td class="tt-event" data-label="Nội dung">Văn nghệ ngắn</td>
+                <td data-label="Chi tiết">Tiết mục văn nghệ giao lưu khuấy động không khí chương trình</td>
+                <td data-label="Địa điểm">Hội trường A2</td>
               </tr>
               <tr>
-                <td class="tt-time">18:15 - 18:30</td>
-                <td class="tt-event">Diễn giả 3 - Lý Thị C</td>
-                <td>Phần chia sẻ chính (15 phút)</td>
-                <td>Hội trường A2</td>
+                <td class="tt-time" data-label="Thời gian">18:15 - 18:30</td>
+                <td class="tt-event" data-label="Nội dung">Diễn giả 3 - Lý Thị C</td>
+                <td data-label="Chi tiết">Phần chia sẻ chính (15 phút)</td>
+                <td data-label="Địa điểm">Hội trường A2</td>
               </tr>
               <tr>
-                <td class="tt-time">18:30 - 18:35</td>
-                <td class="tt-event">QnA - Lý Thị C</td>
-                <td>Hỏi đáp nhanh cùng khán giả (5 phút)</td>
-                <td>Hội trường A2</td>
+                <td class="tt-time" data-label="Thời gian">18:30 - 18:35</td>
+                <td class="tt-event" data-label="Nội dung">QnA - Lý Thị C</td>
+                <td data-label="Chi tiết">Hỏi đáp nhanh cùng khán giả (5 phút)</td>
+                <td data-label="Địa điểm">Hội trường A2</td>
               </tr>
               <tr>
-                <td class="tt-time">18:35 - 18:50</td>
-                <td class="tt-event">Diễn giả 4 - Trần Minh D</td>
-                <td>Phần chia sẻ chính (15 phút)</td>
-                <td>Hội trường A2</td>
+                <td class="tt-time" data-label="Thời gian">18:35 - 18:50</td>
+                <td class="tt-event" data-label="Nội dung">Diễn giả 4 - Trần Minh D</td>
+                <td data-label="Chi tiết">Phần chia sẻ chính (15 phút)</td>
+                <td data-label="Địa điểm">Hội trường A2</td>
               </tr>
               <tr>
-                <td class="tt-time">18:50 - 18:55</td>
-                <td class="tt-event">QnA - Trần Minh D</td>
-                <td>Hỏi đáp nhanh cùng khán giả (5 phút)</td>
-                <td>Hội trường A2</td>
+                <td class="tt-time" data-label="Thời gian">18:50 - 18:55</td>
+                <td class="tt-event" data-label="Nội dung">QnA - Trần Minh D</td>
+                <td data-label="Chi tiết">Hỏi đáp nhanh cùng khán giả (5 phút)</td>
+                <td data-label="Địa điểm">Hội trường A2</td>
               </tr>
               <tr>
-                <td class="tt-time">18:55 - 19:15</td>
-                <td class="tt-event">Bế mạc &amp; Chụp ảnh lưu niệm</td>
-                <td>Trao giấy chứng nhận, tri ân nhà tài trợ và kết thúc chương trình</td>
-                <td>Sân khấu</td>
+                <td class="tt-time" data-label="Thời gian">18:55 - 19:15</td>
+                <td class="tt-event" data-label="Nội dung">Bế mạc &amp; Chụp ảnh lưu niệm</td>
+                <td data-label="Chi tiết">Trao giấy chứng nhận, tri ân nhà tài trợ và kết thúc chương trình</td>
+                <td data-label="Địa điểm">Sân khấu</td>
               </tr>
             </tbody>
           </table>

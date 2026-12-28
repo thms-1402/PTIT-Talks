@@ -1,19 +1,34 @@
 <!DOCTYPE html>
+<!-- Nguyễn Đức Hiếu — PTIT Talks Timeline (EN) -->
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Timeline - PTIT Talks</title>
+  <title>PTIT TALKS</title>
+  <meta name="description" content="Event timetable and schedule for PTIT Talks sessions, keynote talks, Q&amp;A, and networking breaks at A2 Auditorium.">
+  <meta name="keywords" content="PTIT Talks timeline, event schedule, A2 Auditorium, keynote, Q&amp;A, PTIT">
+  <meta name="author" content="PTIT Talks Team">
+  <link rel="icon" href="images/ptitTalks_logo.png" type="image/png">
   <link rel="stylesheet" href="styles.css?v=12">
+  <link rel="stylesheet" href="responsive-fixes.css?v=1">
 </head>
 <body id="top">
   <header class="site-header">
     <div class="header-inner">
+      <a href="index.html" class="header-logo header-logo--mobile" aria-label="PTIT Talks Homepage">
+        <img src="images/ptitTalks_logo.png" alt="PTIT Talks">
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
       <nav class="nav-group" aria-label="Primary navigation">
         <a href="news.html" class="nav-link">News</a>
         <a href="timeline.html" class="nav-link" aria-current="page">Timeline</a>
 
-        <a href="index.html" class="header-logo" aria-label="PTIT Talks Homepage">
+        <a href="index.html" class="header-logo header-logo--desktop" aria-label="PTIT Talks Homepage">
           <img src="images/ptitTalks_logo.png" alt="PTIT Talks">
         </a>
 
@@ -36,7 +51,7 @@
 
     <section class="subpage-section">
       <div class="container">
-        <div class="timetable-wrap" style="margin-top: 0;">
+        <div class="timetable-wrap">
           <table class="timetable">
             <thead>
               <tr>
@@ -48,82 +63,82 @@
             </thead>
             <tbody>
               <tr>
-                <td class="tt-time">16:00 - 16:30</td>
-                <td class="tt-event">Check-in &amp; Welcome</td>
-                <td>Guest registration, welcome drinks, and badge pickup</td>
-                <td>Lobby</td>
+                <td class="tt-time" data-label="Time">16:00 - 16:30</td>
+                <td class="tt-event" data-label="Session">Check-in &amp; Welcome</td>
+                <td data-label="Details">Guest registration, welcome drinks, and badge pickup</td>
+                <td data-label="Location">Lobby</td>
               </tr>
               <tr>
-                <td class="tt-time">16:30 - 16:50</td>
-                <td class="tt-event">Opening Ceremony</td>
-                <td>Welcome remarks by organisers and introduction of sponsors</td>
-                <td>A2 Auditorium</td>
+                <td class="tt-time" data-label="Time">16:30 - 16:50</td>
+                <td class="tt-event" data-label="Session">Opening Ceremony</td>
+                <td data-label="Details">Welcome remarks by organisers and introduction of sponsors</td>
+                <td data-label="Location">A2 Auditorium</td>
               </tr>
               <tr>
-                <td class="tt-time">16:50 - 17:05</td>
-                <td class="tt-event">Speaker 1 - Nguyen Van A</td>
-                <td>Keynote sharing (15 minutes)</td>
-                <td>A2 Auditorium</td>
+                <td class="tt-time" data-label="Time">16:50 - 17:05</td>
+                <td class="tt-event" data-label="Session">Speaker 1 - Nguyen Van A</td>
+                <td data-label="Details">Keynote sharing (15 minutes)</td>
+                <td data-label="Location">A2 Auditorium</td>
               </tr>
               <tr>
-                <td class="tt-time">17:05 - 17:10</td>
-                <td class="tt-event">Q&amp;A - Nguyen Van A</td>
-                <td>Quick audience questions (5 minutes)</td>
-                <td>A2 Auditorium</td>
+                <td class="tt-time" data-label="Time">17:05 - 17:10</td>
+                <td class="tt-event" data-label="Session">Q&amp;A - Nguyen Van A</td>
+                <td data-label="Details">Quick audience questions (5 minutes)</td>
+                <td data-label="Location">A2 Auditorium</td>
               </tr>
               <tr>
-                <td class="tt-time">17:10 - 17:25</td>
-                <td class="tt-event">Speaker 2 - Nguyen Thi B</td>
-                <td>Keynote sharing (15 minutes)</td>
-                <td>A2 Auditorium</td>
+                <td class="tt-time" data-label="Time">17:10 - 17:25</td>
+                <td class="tt-event" data-label="Session">Speaker 2 - Nguyen Thi B</td>
+                <td data-label="Details">Keynote sharing (15 minutes)</td>
+                <td data-label="Location">A2 Auditorium</td>
               </tr>
               <tr>
-                <td class="tt-time">17:25 - 17:30</td>
-                <td class="tt-event">Q&amp;A - Nguyen Thi B</td>
-                <td>Quick audience questions (5 minutes)</td>
-                <td>A2 Auditorium</td>
+                <td class="tt-time" data-label="Time">17:25 - 17:30</td>
+                <td class="tt-event" data-label="Session">Q&amp;A - Nguyen Thi B</td>
+                <td data-label="Details">Quick audience questions (5 minutes)</td>
+                <td data-label="Location">A2 Auditorium</td>
               </tr>
               <tr>
-                <td class="tt-time">17:30 - 18:00</td>
-                <td class="tt-event">Tea Break &amp; Networking</td>
-                <td>Refreshments provided by accompanying sponsors</td>
-                <td>Lobby</td>
+                <td class="tt-time" data-label="Time">17:30 - 18:00</td>
+                <td class="tt-event" data-label="Session">Tea Break &amp; Networking</td>
+                <td data-label="Details">Refreshments provided by accompanying sponsors</td>
+                <td data-label="Location">Lobby</td>
               </tr>
               <tr>
-                <td class="tt-time">18:00 - 18:15</td>
-                <td class="tt-event">Short Performance</td>
-                <td>Musical showcase by PTIT students to energize the evening</td>
-                <td>A2 Auditorium</td>
+                <td class="tt-time" data-label="Time">18:00 - 18:15</td>
+                <td class="tt-event" data-label="Session">Short Performance</td>
+                <td data-label="Details">Musical showcase by PTIT students to energize the evening</td>
+                <td data-label="Location">A2 Auditorium</td>
               </tr>
               <tr>
-                <td class="tt-time">18:15 - 18:30</td>
-                <td class="tt-event">Speaker 3 - Ly Thi C</td>
-                <td>Keynote sharing (15 minutes)</td>
-                <td>A2 Auditorium</td>
+                <td class="tt-time" data-label="Time">18:15 - 18:30</td>
+                <td class="tt-event" data-label="Session">Speaker 3 - Ly Thi C</td>
+                <td data-label="Details">Keynote sharing (15 minutes)</td>
+                <td data-label="Location">A2 Auditorium</td>
               </tr>
               <tr>
-                <td class="tt-time">18:30 - 18:35</td>
-                <td class="tt-event">Q&amp;A - Ly Thi C</td>
-                <td>Quick audience questions (5 minutes)</td>
-                <td>A2 Auditorium</td>
+                <td class="tt-time" data-label="Time">18:30 - 18:35</td>
+                <td class="tt-event" data-label="Session">Q&amp;A - Ly Thi C</td>
+                <td data-label="Details">Quick audience questions (5 minutes)</td>
+                <td data-label="Location">A2 Auditorium</td>
               </tr>
               <tr>
-                <td class="tt-time">18:35 - 18:50</td>
-                <td class="tt-event">Speaker 4 - Tran Minh D</td>
-                <td>Keynote sharing (15 minutes)</td>
-                <td>A2 Auditorium</td>
+                <td class="tt-time" data-label="Time">18:35 - 18:50</td>
+                <td class="tt-event" data-label="Session">Speaker 4 - Tran Minh D</td>
+                <td data-label="Details">Keynote sharing (15 minutes)</td>
+                <td data-label="Location">A2 Auditorium</td>
               </tr>
               <tr>
-                <td class="tt-time">18:50 - 18:55</td>
-                <td class="tt-event">Q&amp;A - Tran Minh D</td>
-                <td>Quick audience questions (5 minutes)</td>
-                <td>A2 Auditorium</td>
+                <td class="tt-time" data-label="Time">18:50 - 18:55</td>
+                <td class="tt-event" data-label="Session">Q&amp;A - Tran Minh D</td>
+                <td data-label="Details">Quick audience questions (5 minutes)</td>
+                <td data-label="Location">A2 Auditorium</td>
               </tr>
               <tr>
-                <td class="tt-time">18:55 - 19:15</td>
-                <td class="tt-event">Closing &amp; Group Photo</td>
-                <td>Certificate presentation, sponsor appreciation, and farewell</td>
-                <td>Stage</td>
+                <td class="tt-time" data-label="Time">18:55 - 19:15</td>
+                <td class="tt-event" data-label="Session">Closing &amp; Group Photo</td>
+                <td data-label="Details">Certificate presentation, sponsor appreciation, and farewell</td>
+                <td data-label="Location">Stage</td>
               </tr>
             </tbody>
           </table>
