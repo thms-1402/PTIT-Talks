@@ -479,23 +479,6 @@ ol {
   transform: scale(1.04);
 }
 
-/* Fallback CSS art gradients in case images are absent */
-.feature-card--blue {
-  background:
-    repeating-linear-gradient(90deg, rgba(165, 180, 252, 0.16) 0px, rgba(165, 180, 252, 0.16) 6px, transparent 6px, transparent 22px),
-    radial-gradient(circle at 50% 25%, #6366f1 0%, #312e81 48%, #09061a 100%);
-}
-
-.feature-card--red {
-  background:
-    radial-gradient(circle at 58% 22%, #fbbf24 0%, #ef4444 35%, #450a0a 75%, #09040a 100%);
-}
-
-.feature-card--magenta {
-  background:
-    radial-gradient(circle at 48% 28%, #f0abfc 0%, #c026d3 36%, #3b0764 72%, #0a0414 100%);
-}
-
 .feature-card::after {
   content: "";
   position: absolute;

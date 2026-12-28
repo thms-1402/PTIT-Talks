@@ -47,6 +47,25 @@ a { text-underline-offset: 3px; }
   margin-top: 0;
 }
 
+/* Thẻ tin tức có thể bấm trọn thẻ */
+.feature-card-link {
+  color: inherit;
+  text-decoration: none;
+}
+.feature-card-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+}
+.feature-card-link:focus-visible {
+  outline: none;
+}
+.feature-card:has(.feature-card-link:focus-visible) {
+  outline: 2px solid #c084fc;
+  outline-offset: 4px;
+}
+
 /* Focus bàn phím & vùng bấm chuẩn cho trang Contact */
 .form-field input:focus-visible,
 .form-field select:focus-visible,
